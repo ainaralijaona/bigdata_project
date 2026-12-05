@@ -2,7 +2,7 @@
 
 ## Auteurs
 - Ralijaona Aina
-- Lyagoubi Zyad
+- Lyagoubi Ziad
 
 ## Prérequis
 - Un compte sur le Datalab Onyxia (`onyxia.adm.adaltas.cloud`) et son bucket S3 personnel.
