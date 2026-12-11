@@ -1,8 +1,8 @@
 # Régularité des TGV par liaison — pipeline Big Data sur Onyxia
 
 ## Auteurs
-- Ralijaona Aina
-- Lyagoubi Ziad
+- RALIJAONA Aina
+- LYAGOUBI Ziad
 
 ## Prérequis
 - Un compte sur le Datalab Onyxia (`onyxia.adm.adaltas.cloud`) et son bucket S3 personnel.
@@ -38,7 +38,7 @@ Le classement est-il stable dans le temps ?
    ```
 2. **Code** : dans le terminal du service Jupyter-pyspark :
    ```bash
-   cd ~/work && git clone https://github.com/ainaralijaona/bigdata_project.git
+   cd ~/work && git clone https://github.com/COMPTE/bigdata_project.git
    ```
 3. **Exécution** : ouvrir `bigdata_project/src/pipeline_tgv.ipynb` et exécuter les cellules dans l'ordre (Kernel → Restart & Run All) :
 
